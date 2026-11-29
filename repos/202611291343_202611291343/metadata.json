@@ -1,0 +1,69 @@
+{
+  "url": "https://github.com/Chocolate4U/Iran-v2ray-rules/releases/download/202611291343/Services.mmdb",
+  "method": "github_release",
+  "repo": "Chocolate4U/Iran-v2ray-rules",
+  "tag": "202611291343",
+  "assets": [
+    {
+      "name": "Country-lite.mmdb",
+      "size": 130420
+    },
+    {
+      "name": "Country.mmdb",
+      "size": 8417395
+    },
+    {
+      "name": "geoip-lite.dat",
+      "size": 37252
+    },
+    {
+      "name": "geoip-services.dat",
+      "size": 341484
+    },
+    {
+      "name": "geoip.dat",
+      "size": 16497561
+    },
+    {
+      "name": "geosite-lite.dat",
+      "size": 1947372
+    },
+    {
+      "name": "geosite.dat",
+      "size": 8179624
+    },
+    {
+      "name": "security-ip.dat",
+      "size": 14055
+    },
+    {
+      "name": "Security-ip.mmdb",
+      "size": 184801
+    },
+    {
+      "name": "security.dat",
+      "size": 2727802
+    },
+    {
+      "name": "Services.mmdb",
+      "size": 532839
+    }
+  ],
+  "crc32": {
+    "geoip-lite.dat": "3d89fcb6",
+    "geosite.dat": "85512570",
+    "security-ip.dat": "d674f392",
+    "geosite-lite.dat": "8af59fcb",
+    "Security-ip.mmdb": "0a4c99fa",
+    "geoip-services.dat": "376ef52d",
+    "geoip.dat": "2f4aa2f4",
+    "security.dat": "04e43b38",
+    "Country-lite.mmdb": "ca7f52ac",
+    "Country.mmdb": "8e4d75a0",
+    "Services.mmdb": "353a7abe"
+  },
+  "total_size": 39010605,
+  "release_date": "2026-11-29T13:45:14Z",
+  "use_lfs": false,
+  "downloaded": "2026-11-29T14:41:38.664859+00:00"
+}
