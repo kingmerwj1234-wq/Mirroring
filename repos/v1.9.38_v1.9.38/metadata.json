@@ -70,25 +70,25 @@
     }
   ],
   "crc32": {
-    "mhrv-rs-linux-musl-amd64.tar.zip": "33857a6f",
-    "mhrv-rs-android-x86_64-v1.9.38.zip": "c8a7a8f0",
-    "mhrv-rs-linux-arm64.tar.zip": "6ec27385",
-    "mhrv-rs-macos-arm64-app.zip": "e0629e50",
-    "mhrv-rs-linux-amd64.tar.zip": "e43866cc",
     "mhrv-rs-macos-amd64-app.zip": "1c68aa8a",
-    "mhrv-rs-raspbian-armhf.tar.zip": "37d01c6b",
-    "mhrv-rs-macos-amd64.tar.zip": "2612ca39",
-    "mhrv-rs-android-x86-v1.9.38.zip": "05d8b4a3",
+    "mhrv-rs-android-x86-v1.9.38.zip": "6e9141d4",
+    "mhrv-rs-linux-amd64.tar.zip": "66c6e0da",
+    "mhrv-rs-macos-amd64.tar.zip": "da99c897",
     "mhrv-rs-windows-amd64.zip": "2583b409",
-    "mhrv-rs-linux-musl-arm64.tar.zip": "cdcb158d",
-    "mhrv-rs-macos-arm64.tar.zip": "3efa4e80",
-    "mhrv-rs-android-armeabi-v7a-v1.9.38.zip": "c7c304e2",
-    "mhrv-rs-android-arm64-v8a-v1.9.38.zip": "c23e16d5",
-    "mhrv-rs-android-universal-v1.9.38.zip": "d50f6013",
-    "mhrv-rs-openwrt-mipsel-softfloat.tar.zip": "07fe88eb"
+    "mhrv-rs-openwrt-mipsel-softfloat.tar.zip": "a2158ece",
+    "mhrv-rs-linux-musl-amd64.tar.zip": "014badb3",
+    "mhrv-rs-android-arm64-v8a-v1.9.38.zip": "dabdc0e1",
+    "mhrv-rs-android-armeabi-v7a-v1.9.38.zip": "dd82dfe4",
+    "mhrv-rs-android-universal-v1.9.38.zip": "f9e5366b",
+    "mhrv-rs-android-x86_64-v1.9.38.zip": "d9c76b8b",
+    "mhrv-rs-macos-arm64.tar.zip": "a85c0947",
+    "mhrv-rs-linux-arm64.tar.zip": "6afdbed2",
+    "mhrv-rs-macos-arm64-app.zip": "e0629e50",
+    "mhrv-rs-raspbian-armhf.tar.zip": "5b32098b",
+    "mhrv-rs-linux-musl-arm64.tar.zip": "53ed5464"
   },
   "total_size": 147346233,
   "release_date": "2026-10-12T18:33:58Z",
   "use_lfs": false,
-  "downloaded": "2026-12-09T19:34:58.616248+00:00"
+  "downloaded": "2026-12-10T21:33:35.175394+00:00"
 }
