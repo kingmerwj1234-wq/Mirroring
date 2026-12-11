@@ -1,285 +1,5 @@
 {
   "repos": {
-    "ajavadinezhad/zyrln": {
-      "folder": "repos/v2.1-pre-2_v2.1-pre-2",
-      "tag": "v2.1-pre-2",
-      "files": [
-        {
-          "name": "zyrln-2.1-pre-2-vps.zip",
-          "size": 9873748,
-          "crc32": "a1f43f25",
-          "path": "repos/v2.1-pre-2_v2.1-pre-2/zyrln-2.1-pre-2-vps.zip"
-        },
-        {
-          "name": "zyrln-2.1-pre-2-android.zip",
-          "size": 13059483,
-          "crc32": "d00ff97e",
-          "path": "repos/v2.1-pre-2_v2.1-pre-2/zyrln-2.1-pre-2-android.zip"
-        },
-        {
-          "name": "zyrln-2.1-pre-2-windows-amd64.zip",
-          "size": 7320244,
-          "crc32": "349ea030",
-          "path": "repos/v2.1-pre-2_v2.1-pre-2/zyrln-2.1-pre-2-windows-amd64.zip"
-        },
-        {
-          "name": "zyrln-2.1-pre-2-linux-amd64",
-          "size": 13921927,
-          "crc32": "562f0db0",
-          "path": "repos/v2.1-pre-2_v2.1-pre-2/zyrln-2.1-pre-2-linux-amd64"
-        },
-        {
-          "name": "zyrln-2.1-pre-2-darwin-amd64",
-          "size": 14088992,
-          "crc32": "c2570d7a",
-          "path": "repos/v2.1-pre-2_v2.1-pre-2/zyrln-2.1-pre-2-darwin-amd64"
-        }
-      ],
-      "original_assets": [
-        {
-          "name": "zyrln-2.1-pre-2-android.apk",
-          "size": 26657309
-        },
-        {
-          "name": "zyrln-2.1-pre-2-darwin-amd64",
-          "size": 14088992
-        },
-        {
-          "name": "zyrln-2.1-pre-2-darwin-arm64",
-          "size": 13472482
-        },
-        {
-          "name": "zyrln-2.1-pre-2-linux-amd64",
-          "size": 13921927
-        },
-        {
-          "name": "zyrln-2.1-pre-2-vps.zip",
-          "size": 9873748
-        },
-        {
-          "name": "zyrln-2.1-pre-2-windows-amd64.exe",
-          "size": 14018048
-        }
-      ],
-      "url": "https://github.com/ajavadinezhad/zyrln/releases/download/v2.1-pre-2/zyrln-2.1-pre-2-windows-amd64.exe",
-      "method": "github_release"
-    },
-    "therealaleph/MasterHttpRelayVPN-RUST": {
-      "folder": "repos/v1.9.38_v1.9.38",
-      "tag": "v1.9.38",
-      "files": [
-        {
-          "name": "mhrv-rs-macos-amd64-app.zip",
-          "size": 5769963,
-          "crc32": "1c68aa8a",
-          "path": "repos/v1.9.38_v1.9.38/mhrv-rs-macos-amd64-app.zip"
-        },
-        {
-          "name": "mhrv-rs-android-x86-v1.9.38.zip",
-          "size": 15085911,
-          "crc32": "6e9141d4",
-          "path": "repos/v1.9.38_v1.9.38/mhrv-rs-android-x86-v1.9.38.zip"
-        },
-        {
-          "name": "mhrv-rs-linux-amd64.tar.zip",
-          "size": 11228990,
-          "crc32": "66c6e0da",
-          "path": "repos/v1.9.38_v1.9.38/mhrv-rs-linux-amd64.tar.zip"
-        },
-        {
-          "name": "mhrv-rs-macos-amd64.tar.zip",
-          "size": 8486742,
-          "crc32": "da99c897",
-          "path": "repos/v1.9.38_v1.9.38/mhrv-rs-macos-amd64.tar.zip"
-        },
-        {
-          "name": "mhrv-rs-windows-amd64.zip",
-          "size": 9062913,
-          "crc32": "2583b409",
-          "path": "repos/v1.9.38_v1.9.38/mhrv-rs-windows-amd64.zip"
-        },
-        {
-          "name": "mhrv-rs-openwrt-mipsel-softfloat.tar.zip",
-          "size": 3011838,
-          "crc32": "a2158ece",
-          "path": "repos/v1.9.38_v1.9.38/mhrv-rs-openwrt-mipsel-softfloat.tar.zip"
-        },
-        {
-          "name": "mhrv-rs-linux-musl-amd64.tar.zip",
-          "size": 2993429,
-          "crc32": "014badb3",
-          "path": "repos/v1.9.38_v1.9.38/mhrv-rs-linux-musl-amd64.tar.zip"
-        },
-        {
-          "name": "mhrv-rs-android-arm64-v8a-v1.9.38.zip",
-          "size": 14668118,
-          "crc32": "dabdc0e1",
-          "path": "repos/v1.9.38_v1.9.38/mhrv-rs-android-arm64-v8a-v1.9.38.zip"
-        },
-        {
-          "name": "mhrv-rs-android-armeabi-v7a-v1.9.38.zip",
-          "size": 14207953,
-          "crc32": "dd82dfe4",
-          "path": "repos/v1.9.38_v1.9.38/mhrv-rs-android-armeabi-v7a-v1.9.38.zip"
-        },
-        {
-          "name": "mhrv-rs-android-universal-v1.9.38.zip",
-          "size": 26807606,
-          "crc32": "f9e5366b",
-          "path": "repos/v1.9.38_v1.9.38/mhrv-rs-android-universal-v1.9.38.zip"
-        },
-        {
-          "name": "mhrv-rs-android-x86_64-v1.9.38.zip",
-          "size": 14969660,
-          "crc32": "d9c76b8b",
-          "path": "repos/v1.9.38_v1.9.38/mhrv-rs-android-x86_64-v1.9.38.zip"
-        },
-        {
-          "name": "mhrv-rs-macos-arm64.tar.zip",
-          "size": 7679410,
-          "crc32": "a85c0947",
-          "path": "repos/v1.9.38_v1.9.38/mhrv-rs-macos-arm64.tar.zip"
-        },
-        {
-          "name": "mhrv-rs-linux-arm64.tar.zip",
-          "size": 2706198,
-          "crc32": "6afdbed2",
-          "path": "repos/v1.9.38_v1.9.38/mhrv-rs-linux-arm64.tar.zip"
-        },
-        {
-          "name": "mhrv-rs-macos-arm64-app.zip",
-          "size": 5261295,
-          "crc32": "e0629e50",
-          "path": "repos/v1.9.38_v1.9.38/mhrv-rs-macos-arm64-app.zip"
-        },
-        {
-          "name": "mhrv-rs-raspbian-armhf.tar.zip",
-          "size": 2648059,
-          "crc32": "5b32098b",
-          "path": "repos/v1.9.38_v1.9.38/mhrv-rs-raspbian-armhf.tar.zip"
-        },
-        {
-          "name": "mhrv-rs-linux-musl-arm64.tar.zip",
-          "size": 2758148,
-          "crc32": "53ed5464",
-          "path": "repos/v1.9.38_v1.9.38/mhrv-rs-linux-musl-arm64.tar.zip"
-        }
-      ],
-      "original_assets": [
-        {
-          "name": "mhrv-rs-android-arm64-v8a-v1.9.38.apk",
-          "size": 20490669
-        },
-        {
-          "name": "mhrv-rs-android-armeabi-v7a-v1.9.38.apk",
-          "size": 17800605
-        },
-        {
-          "name": "mhrv-rs-android-universal-v1.9.38.apk",
-          "size": 47530315
-        },
-        {
-          "name": "mhrv-rs-android-x86-v1.9.38.apk",
-          "size": 21612149
-        },
-        {
-          "name": "mhrv-rs-android-x86_64-v1.9.38.apk",
-          "size": 21774231
-        },
-        {
-          "name": "mhrv-rs-linux-amd64.tar.gz",
-          "size": 11248175
-        },
-        {
-          "name": "mhrv-rs-linux-arm64.tar.gz",
-          "size": 2710644
-        },
-        {
-          "name": "mhrv-rs-linux-musl-amd64.tar.gz",
-          "size": 2996179
-        },
-        {
-          "name": "mhrv-rs-linux-musl-arm64.tar.gz",
-          "size": 2760102
-        },
-        {
-          "name": "mhrv-rs-macos-amd64-app.zip",
-          "size": 5769963
-        },
-        {
-          "name": "mhrv-rs-macos-amd64.tar.gz",
-          "size": 8490798
-        },
-        {
-          "name": "mhrv-rs-macos-arm64-app.zip",
-          "size": 5261295
-        },
-        {
-          "name": "mhrv-rs-macos-arm64.tar.gz",
-          "size": 7684901
-        },
-        {
-          "name": "mhrv-rs-openwrt-mipsel-softfloat.tar.gz",
-          "size": 3022004
-        },
-        {
-          "name": "mhrv-rs-raspbian-armhf.tar.gz",
-          "size": 2656736
-        },
-        {
-          "name": "mhrv-rs-windows-amd64.zip",
-          "size": 9062913
-        }
-      ],
-      "url": "https://github.com/therealaleph/MasterHttpRelayVPN-RUST/releases/download/v1.9.38/mhrv-rs-windows-amd64.zip",
-      "method": "github_release"
-    },
-    "2dust/v2rayN": {
-      "folder": "repos/8.0.3_8.0.3",
-      "tag": "8.0.3",
-      "files": [
-        {
-          "name": "v2rayN-windows-64_split.zip",
-          "size": 65963366,
-          "crc32": "0640cd6f",
-          "path": "repos/8.0.3_8.0.3/v2rayN-windows-64_split.zip"
-        },
-        {
-          "name": "v2rayN-windows-64_split.z01",
-          "size": 103809024,
-          "crc32": "9e5ffd23",
-          "path": "repos/8.0.3_8.0.3/v2rayN-windows-64_split.z01"
-        }
-      ],
-      "original_assets": [
-        {
-          "name": "v2rayN-windows-64.zip",
-          "size": 169772158
-        }
-      ],
-      "url": "https://github.com/2dust/v2rayN/releases/download/8.0.3/v2rayN-windows-64.zip",
-      "method": "github_release"
-    },
-    "2dust/v2rayNG": {
-      "folder": "repos/2.4.5_2.4.5",
-      "tag": "2.4.5",
-      "files": [
-        {
-          "name": "v2rayNG_2.4.5_universal.zip",
-          "size": 73962087,
-          "crc32": "9b8508d2",
-          "path": "repos/2.4.5_2.4.5/v2rayNG_2.4.5_universal.zip"
-        }
-      ],
-      "original_assets": [
-        {
-          "name": "v2rayNG_2.4.5_universal.apk",
-          "size": 75257718
-        }
-      ],
-      "url": "https://github.com/2dust/v2rayNG/releases/download/2.4.5/v2rayNG_2.4.5_universal.apk",
-      "method": "github_release"
-    },
     "Chocolate4U/Iran-v2ray-rules": {
       "folder": "repos/202612102006_202612102006",
       "tag": "202612102006",
@@ -398,6 +118,280 @@
         }
       ],
       "url": "https://github.com/Chocolate4U/Iran-v2ray-rules/releases/download/202612102006/Services.mmdb",
+      "method": "github_release"
+    },
+    "ajavadinezhad/zyrln": {
+      "folder": "repos/v2.1-pre-2_v2.1-pre-2",
+      "tag": "v2.1-pre-2",
+      "files": [
+        {
+          "name": "zyrln-2.1-pre-2-android.zip",
+          "size": 13059483,
+          "crc32": "ae59128c",
+          "path": "repos/v2.1-pre-2_v2.1-pre-2/zyrln-2.1-pre-2-android.zip"
+        },
+        {
+          "name": "zyrln-2.1-pre-2-windows-amd64.zip",
+          "size": 7320244,
+          "crc32": "0d82bdbb",
+          "path": "repos/v2.1-pre-2_v2.1-pre-2/zyrln-2.1-pre-2-windows-amd64.zip"
+        },
+        {
+          "name": "zyrln-2.1-pre-2-darwin-amd64",
+          "size": 14088992,
+          "crc32": "c2570d7a",
+          "path": "repos/v2.1-pre-2_v2.1-pre-2/zyrln-2.1-pre-2-darwin-amd64"
+        },
+        {
+          "name": "zyrln-2.1-pre-2-vps.zip",
+          "size": 9873748,
+          "crc32": "a1f43f25",
+          "path": "repos/v2.1-pre-2_v2.1-pre-2/zyrln-2.1-pre-2-vps.zip"
+        }
+      ],
+      "original_assets": [
+        {
+          "name": "zyrln-2.1-pre-2-android.apk",
+          "size": 26657309
+        },
+        {
+          "name": "zyrln-2.1-pre-2-darwin-amd64",
+          "size": 14088992
+        },
+        {
+          "name": "zyrln-2.1-pre-2-darwin-arm64",
+          "size": 13472482
+        },
+        {
+          "name": "zyrln-2.1-pre-2-linux-amd64",
+          "size": 13921927
+        },
+        {
+          "name": "zyrln-2.1-pre-2-vps.zip",
+          "size": 9873748
+        },
+        {
+          "name": "zyrln-2.1-pre-2-windows-amd64.exe",
+          "size": 14018048
+        }
+      ],
+      "url": "https://github.com/ajavadinezhad/zyrln/releases/download/v2.1-pre-2/zyrln-2.1-pre-2-windows-amd64.exe",
+      "method": "github_release"
+    },
+    "therealaleph/MasterHttpRelayVPN-RUST": {
+      "folder": "repos/v1.9.38_v1.9.38",
+      "tag": "v1.9.38",
+      "files": [
+        {
+          "name": "mhrv-rs-linux-musl-amd64.tar.zip",
+          "size": 2993429,
+          "crc32": "b30626a0",
+          "path": "repos/v1.9.38_v1.9.38/mhrv-rs-linux-musl-amd64.tar.zip"
+        },
+        {
+          "name": "mhrv-rs-android-x86_64-v1.9.38.zip",
+          "size": 14969660,
+          "crc32": "1f96e0e1",
+          "path": "repos/v1.9.38_v1.9.38/mhrv-rs-android-x86_64-v1.9.38.zip"
+        },
+        {
+          "name": "mhrv-rs-linux-arm64.tar.zip",
+          "size": 2706198,
+          "crc32": "2a72ccab",
+          "path": "repos/v1.9.38_v1.9.38/mhrv-rs-linux-arm64.tar.zip"
+        },
+        {
+          "name": "mhrv-rs-macos-arm64-app.zip",
+          "size": 5261295,
+          "crc32": "e0629e50",
+          "path": "repos/v1.9.38_v1.9.38/mhrv-rs-macos-arm64-app.zip"
+        },
+        {
+          "name": "mhrv-rs-linux-amd64.tar.zip",
+          "size": 11228990,
+          "crc32": "f58d1ec3",
+          "path": "repos/v1.9.38_v1.9.38/mhrv-rs-linux-amd64.tar.zip"
+        },
+        {
+          "name": "mhrv-rs-macos-amd64-app.zip",
+          "size": 5769963,
+          "crc32": "1c68aa8a",
+          "path": "repos/v1.9.38_v1.9.38/mhrv-rs-macos-amd64-app.zip"
+        },
+        {
+          "name": "mhrv-rs-raspbian-armhf.tar.zip",
+          "size": 2648059,
+          "crc32": "3a4f9ff2",
+          "path": "repos/v1.9.38_v1.9.38/mhrv-rs-raspbian-armhf.tar.zip"
+        },
+        {
+          "name": "mhrv-rs-macos-amd64.tar.zip",
+          "size": 8486742,
+          "crc32": "9ea4f860",
+          "path": "repos/v1.9.38_v1.9.38/mhrv-rs-macos-amd64.tar.zip"
+        },
+        {
+          "name": "mhrv-rs-android-x86-v1.9.38.zip",
+          "size": 15085911,
+          "crc32": "8c293ce9",
+          "path": "repos/v1.9.38_v1.9.38/mhrv-rs-android-x86-v1.9.38.zip"
+        },
+        {
+          "name": "mhrv-rs-windows-amd64.zip",
+          "size": 9062913,
+          "crc32": "2583b409",
+          "path": "repos/v1.9.38_v1.9.38/mhrv-rs-windows-amd64.zip"
+        },
+        {
+          "name": "mhrv-rs-linux-musl-arm64.tar.zip",
+          "size": 2758148,
+          "crc32": "e71fab57",
+          "path": "repos/v1.9.38_v1.9.38/mhrv-rs-linux-musl-arm64.tar.zip"
+        },
+        {
+          "name": "mhrv-rs-macos-arm64.tar.zip",
+          "size": 7679410,
+          "crc32": "6cb1e3c8",
+          "path": "repos/v1.9.38_v1.9.38/mhrv-rs-macos-arm64.tar.zip"
+        },
+        {
+          "name": "mhrv-rs-android-armeabi-v7a-v1.9.38.zip",
+          "size": 14207953,
+          "crc32": "2e2a57b7",
+          "path": "repos/v1.9.38_v1.9.38/mhrv-rs-android-armeabi-v7a-v1.9.38.zip"
+        },
+        {
+          "name": "mhrv-rs-android-arm64-v8a-v1.9.38.zip",
+          "size": 14668118,
+          "crc32": "d0673709",
+          "path": "repos/v1.9.38_v1.9.38/mhrv-rs-android-arm64-v8a-v1.9.38.zip"
+        },
+        {
+          "name": "mhrv-rs-android-universal-v1.9.38.zip",
+          "size": 26807606,
+          "crc32": "eed0e076",
+          "path": "repos/v1.9.38_v1.9.38/mhrv-rs-android-universal-v1.9.38.zip"
+        },
+        {
+          "name": "mhrv-rs-openwrt-mipsel-softfloat.tar.zip",
+          "size": 3011838,
+          "crc32": "fa7a5604",
+          "path": "repos/v1.9.38_v1.9.38/mhrv-rs-openwrt-mipsel-softfloat.tar.zip"
+        }
+      ],
+      "original_assets": [
+        {
+          "name": "mhrv-rs-android-arm64-v8a-v1.9.38.apk",
+          "size": 20490669
+        },
+        {
+          "name": "mhrv-rs-android-armeabi-v7a-v1.9.38.apk",
+          "size": 17800605
+        },
+        {
+          "name": "mhrv-rs-android-universal-v1.9.38.apk",
+          "size": 47530315
+        },
+        {
+          "name": "mhrv-rs-android-x86-v1.9.38.apk",
+          "size": 21612149
+        },
+        {
+          "name": "mhrv-rs-android-x86_64-v1.9.38.apk",
+          "size": 21774231
+        },
+        {
+          "name": "mhrv-rs-linux-amd64.tar.gz",
+          "size": 11248175
+        },
+        {
+          "name": "mhrv-rs-linux-arm64.tar.gz",
+          "size": 2710644
+        },
+        {
+          "name": "mhrv-rs-linux-musl-amd64.tar.gz",
+          "size": 2996179
+        },
+        {
+          "name": "mhrv-rs-linux-musl-arm64.tar.gz",
+          "size": 2760102
+        },
+        {
+          "name": "mhrv-rs-macos-amd64-app.zip",
+          "size": 5769963
+        },
+        {
+          "name": "mhrv-rs-macos-amd64.tar.gz",
+          "size": 8490798
+        },
+        {
+          "name": "mhrv-rs-macos-arm64-app.zip",
+          "size": 5261295
+        },
+        {
+          "name": "mhrv-rs-macos-arm64.tar.gz",
+          "size": 7684901
+        },
+        {
+          "name": "mhrv-rs-openwrt-mipsel-softfloat.tar.gz",
+          "size": 3022004
+        },
+        {
+          "name": "mhrv-rs-raspbian-armhf.tar.gz",
+          "size": 2656736
+        },
+        {
+          "name": "mhrv-rs-windows-amd64.zip",
+          "size": 9062913
+        }
+      ],
+      "url": "https://github.com/therealaleph/MasterHttpRelayVPN-RUST/releases/download/v1.9.38/mhrv-rs-windows-amd64.zip",
+      "method": "github_release"
+    },
+    "2dust/v2rayN": {
+      "folder": "repos/8.0.4_8.0.4",
+      "tag": "8.0.4",
+      "files": [
+        {
+          "name": "v2rayN-windows-64_split.z01",
+          "size": 103809024,
+          "crc32": "b86f43b7",
+          "path": "repos/8.0.4_8.0.4/v2rayN-windows-64_split.z01"
+        },
+        {
+          "name": "v2rayN-windows-64_split.zip",
+          "size": 66230202,
+          "crc32": "3505dae6",
+          "path": "repos/8.0.4_8.0.4/v2rayN-windows-64_split.zip"
+        }
+      ],
+      "original_assets": [
+        {
+          "name": "v2rayN-windows-64.zip",
+          "size": 170038994
+        }
+      ],
+      "url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-64.zip",
+      "method": "github_release"
+    },
+    "2dust/v2rayNG": {
+      "folder": "repos/2.4.5_2.4.5",
+      "tag": "2.4.5",
+      "files": [
+        {
+          "name": "v2rayNG_2.4.5_universal.zip",
+          "size": 73962087,
+          "crc32": "91a9c8c3",
+          "path": "repos/2.4.5_2.4.5/v2rayNG_2.4.5_universal.zip"
+        }
+      ],
+      "original_assets": [
+        {
+          "name": "v2rayNG_2.4.5_universal.apk",
+          "size": 75257718
+        }
+      ],
+      "url": "https://github.com/2dust/v2rayNG/releases/download/2.4.5/v2rayNG_2.4.5_universal.apk",
       "method": "github_release"
     }
   },

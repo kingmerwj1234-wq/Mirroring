@@ -1,0 +1,20 @@
+{
+  "url": "https://github.com/2dust/v2rayN/releases/download/8.0.4/v2rayN-windows-64.zip",
+  "method": "github_release",
+  "repo": "2dust/v2rayN",
+  "tag": "8.0.4",
+  "assets": [
+    {
+      "name": "v2rayN-windows-64.zip",
+      "size": 170038994
+    }
+  ],
+  "crc32": {
+    "v2rayN-windows-64_split.z01": "b86f43b7",
+    "v2rayN-windows-64_split.zip": "3505dae6"
+  },
+  "total_size": 170039226,
+  "release_date": "2026-12-11T07:41:37Z",
+  "use_lfs": false,
+  "downloaded": "2026-12-11T22:35:46.007732+00:00"
+}
