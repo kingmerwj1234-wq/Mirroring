@@ -24,8 +24,8 @@
 
 | File | Size | CRC32 |
 |--- |--- |---|
-| [`zyrln-2.1-pre-2-android.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv2.1-pre-2_v2.1-pre-2%2Fzyrln-2.1-pre-2-android.zip) | 12.5 MB | ae59128c |
-| [`zyrln-2.1-pre-2-windows-amd64.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv2.1-pre-2_v2.1-pre-2%2Fzyrln-2.1-pre-2-windows-amd64.zip) | 7.0 MB | 0d82bdbb |
+| [`zyrln-2.1-pre-2-android.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv2.1-pre-2_v2.1-pre-2%2Fzyrln-2.1-pre-2-android.zip) | 12.5 MB | 7a010ead |
+| [`zyrln-2.1-pre-2-windows-amd64.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv2.1-pre-2_v2.1-pre-2%2Fzyrln-2.1-pre-2-windows-amd64.zip) | 7.0 MB | c9df9b6a |
 | [`zyrln-2.1-pre-2-darwin-amd64`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv2.1-pre-2_v2.1-pre-2%2Fzyrln-2.1-pre-2-darwin-amd64) | 13.4 MB | c2570d7a |
 | [`zyrln-2.1-pre-2-vps.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv2.1-pre-2_v2.1-pre-2%2Fzyrln-2.1-pre-2-vps.zip) | 9.4 MB | a1f43f25 |
 
@@ -35,22 +35,22 @@
 
 | File | Size | CRC32 |
 |--- |--- |---|
-| [`mhrv-rs-linux-musl-amd64.tar.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv1.9.38_v1.9.38%2Fmhrv-rs-linux-musl-amd64.tar.zip) | 2.9 MB | b30626a0 |
-| [`mhrv-rs-android-x86_64-v1.9.38.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv1.9.38_v1.9.38%2Fmhrv-rs-android-x86_64-v1.9.38.zip) | 14.3 MB | 1f96e0e1 |
-| [`mhrv-rs-linux-arm64.tar.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv1.9.38_v1.9.38%2Fmhrv-rs-linux-arm64.tar.zip) | 2.6 MB | 2a72ccab |
+| [`mhrv-rs-linux-musl-amd64.tar.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv1.9.38_v1.9.38%2Fmhrv-rs-linux-musl-amd64.tar.zip) | 2.9 MB | 2a01f941 |
+| [`mhrv-rs-android-x86_64-v1.9.38.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv1.9.38_v1.9.38%2Fmhrv-rs-android-x86_64-v1.9.38.zip) | 14.3 MB | 7fb074c8 |
+| [`mhrv-rs-linux-arm64.tar.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv1.9.38_v1.9.38%2Fmhrv-rs-linux-arm64.tar.zip) | 2.6 MB | 3a27a160 |
 | [`mhrv-rs-macos-arm64-app.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv1.9.38_v1.9.38%2Fmhrv-rs-macos-arm64-app.zip) | 5.0 MB | e0629e50 |
-| [`mhrv-rs-linux-amd64.tar.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv1.9.38_v1.9.38%2Fmhrv-rs-linux-amd64.tar.zip) | 10.7 MB | f58d1ec3 |
+| [`mhrv-rs-linux-amd64.tar.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv1.9.38_v1.9.38%2Fmhrv-rs-linux-amd64.tar.zip) | 10.7 MB | 6ea06c84 |
 | [`mhrv-rs-macos-amd64-app.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv1.9.38_v1.9.38%2Fmhrv-rs-macos-amd64-app.zip) | 5.5 MB | 1c68aa8a |
-| [`mhrv-rs-raspbian-armhf.tar.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv1.9.38_v1.9.38%2Fmhrv-rs-raspbian-armhf.tar.zip) | 2.5 MB | 3a4f9ff2 |
-| [`mhrv-rs-macos-amd64.tar.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv1.9.38_v1.9.38%2Fmhrv-rs-macos-amd64.tar.zip) | 8.1 MB | 9ea4f860 |
-| [`mhrv-rs-android-x86-v1.9.38.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv1.9.38_v1.9.38%2Fmhrv-rs-android-x86-v1.9.38.zip) | 14.4 MB | 8c293ce9 |
+| [`mhrv-rs-raspbian-armhf.tar.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv1.9.38_v1.9.38%2Fmhrv-rs-raspbian-armhf.tar.zip) | 2.5 MB | 80f30767 |
+| [`mhrv-rs-macos-amd64.tar.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv1.9.38_v1.9.38%2Fmhrv-rs-macos-amd64.tar.zip) | 8.1 MB | a384309d |
+| [`mhrv-rs-android-x86-v1.9.38.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv1.9.38_v1.9.38%2Fmhrv-rs-android-x86-v1.9.38.zip) | 14.4 MB | 9ec8c9bc |
 | [`mhrv-rs-windows-amd64.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv1.9.38_v1.9.38%2Fmhrv-rs-windows-amd64.zip) | 8.6 MB | 2583b409 |
-| [`mhrv-rs-linux-musl-arm64.tar.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv1.9.38_v1.9.38%2Fmhrv-rs-linux-musl-arm64.tar.zip) | 2.6 MB | e71fab57 |
-| [`mhrv-rs-macos-arm64.tar.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv1.9.38_v1.9.38%2Fmhrv-rs-macos-arm64.tar.zip) | 7.3 MB | 6cb1e3c8 |
-| [`mhrv-rs-android-armeabi-v7a-v1.9.38.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv1.9.38_v1.9.38%2Fmhrv-rs-android-armeabi-v7a-v1.9.38.zip) | 13.5 MB | 2e2a57b7 |
-| [`mhrv-rs-android-arm64-v8a-v1.9.38.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv1.9.38_v1.9.38%2Fmhrv-rs-android-arm64-v8a-v1.9.38.zip) | 14.0 MB | d0673709 |
-| [`mhrv-rs-android-universal-v1.9.38.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv1.9.38_v1.9.38%2Fmhrv-rs-android-universal-v1.9.38.zip) | 25.6 MB | eed0e076 |
-| [`mhrv-rs-openwrt-mipsel-softfloat.tar.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv1.9.38_v1.9.38%2Fmhrv-rs-openwrt-mipsel-softfloat.tar.zip) | 2.9 MB | fa7a5604 |
+| [`mhrv-rs-linux-musl-arm64.tar.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv1.9.38_v1.9.38%2Fmhrv-rs-linux-musl-arm64.tar.zip) | 2.6 MB | 79857104 |
+| [`mhrv-rs-macos-arm64.tar.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv1.9.38_v1.9.38%2Fmhrv-rs-macos-arm64.tar.zip) | 7.3 MB | 6ffaebdc |
+| [`mhrv-rs-android-armeabi-v7a-v1.9.38.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv1.9.38_v1.9.38%2Fmhrv-rs-android-armeabi-v7a-v1.9.38.zip) | 13.5 MB | faa0c5b1 |
+| [`mhrv-rs-android-arm64-v8a-v1.9.38.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv1.9.38_v1.9.38%2Fmhrv-rs-android-arm64-v8a-v1.9.38.zip) | 14.0 MB | 216e0b3e |
+| [`mhrv-rs-android-universal-v1.9.38.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv1.9.38_v1.9.38%2Fmhrv-rs-android-universal-v1.9.38.zip) | 25.6 MB | 8c2a1c0a |
+| [`mhrv-rs-openwrt-mipsel-softfloat.tar.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv1.9.38_v1.9.38%2Fmhrv-rs-openwrt-mipsel-softfloat.tar.zip) | 2.9 MB | 9cb09dad |
 
 ---
 
@@ -58,8 +58,8 @@
 
 | File | Size | CRC32 |
 |--- |--- |---|
-| [`v2rayN-windows-64_split.z01`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2F8.0.4_8.0.4%2Fv2rayN-windows-64_split.z01) | 99.0 MB | b86f43b7 |
-| [`v2rayN-windows-64_split.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2F8.0.4_8.0.4%2Fv2rayN-windows-64_split.zip) | 63.2 MB | 3505dae6 |
+| [`v2rayN-windows-64_split.z01`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2F8.0.4_8.0.4%2Fv2rayN-windows-64_split.z01) | 99.0 MB | 427e2e4a |
+| [`v2rayN-windows-64_split.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2F8.0.4_8.0.4%2Fv2rayN-windows-64_split.zip) | 63.2 MB | 26472255 |
 
 ---
 
@@ -67,6 +67,6 @@
 
 | File | Size | CRC32 |
 |--- |--- |---|
-| [`v2rayNG_2.4.5_universal.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2F2.4.5_2.4.5%2Fv2rayNG_2.4.5_universal.zip) | 70.5 MB | 91a9c8c3 |
+| [`v2rayNG_2.4.5_universal.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2F2.4.5_2.4.5%2Fv2rayNG_2.4.5_universal.zip) | 70.5 MB | 3d7165db |
 
 ---
