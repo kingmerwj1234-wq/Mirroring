@@ -30,13 +30,13 @@
     }
   ],
   "crc32": {
-    "zyrln-2.1-pre-2-android.zip": "02e4ac1f",
-    "zyrln-2.1-pre-2-windows-amd64.zip": "a31f2640",
+    "zyrln-2.1-pre-2-vps.zip": "a1f43f25",
+    "zyrln-2.1-pre-2-windows-amd64.zip": "33c29e28",
     "zyrln-2.1-pre-2-darwin-amd64": "c2570d7a",
-    "zyrln-2.1-pre-2-vps.zip": "a1f43f25"
+    "zyrln-2.1-pre-2-android.zip": "9fa222a0"
   },
   "total_size": 44342467,
   "release_date": "2026-11-16T15:49:08Z",
   "use_lfs": false,
-  "downloaded": "2026-12-14T23:45:59.461144+00:00"
+  "downloaded": "2026-12-16T01:42:06.692557+00:00"
 }
