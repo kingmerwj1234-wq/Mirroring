@@ -3,7 +3,7 @@
 | Property | Value |
 |--- |---|
 | **URL** | https://github.com/ajavadinezhad/zyrln/releases/tag/v2.1-pre-2 |
-| **Downloaded** | 2026-12-16 16:26 UTC |
+| **Downloaded** | 2026-12-17 12:00 UTC |
 | **Release Date** | 2026-11-16 15:49 UTC (30 days ago) |
 | **Total Size** | 42.3 MB |
 | **Release Name** | v2.1-pre-2 |
@@ -11,9 +11,9 @@
 
 <details><summary>Files</summary>
 
-- [`zyrln-2.1-pre-2-android.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv2.1-pre-2_v2.1-pre-2%2Fzyrln-2.1-pre-2-android.zip) (12.5 MB) `(CRC32: c11d9bea)`
+- [`zyrln-2.1-pre-2-android.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv2.1-pre-2_v2.1-pre-2%2Fzyrln-2.1-pre-2-android.zip) (12.5 MB) `(CRC32: 1509497a)`
 - [`zyrln-2.1-pre-2-darwin-amd64`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv2.1-pre-2_v2.1-pre-2%2Fzyrln-2.1-pre-2-darwin-amd64) (13.4 MB) `(CRC32: c2570d7a)`
 - [`zyrln-2.1-pre-2-vps.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv2.1-pre-2_v2.1-pre-2%2Fzyrln-2.1-pre-2-vps.zip) (9.4 MB) `(CRC32: a1f43f25)`
-- [`zyrln-2.1-pre-2-windows-amd64.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv2.1-pre-2_v2.1-pre-2%2Fzyrln-2.1-pre-2-windows-amd64.zip) (7.0 MB) `(CRC32: d7669d16)`
+- [`zyrln-2.1-pre-2-windows-amd64.zip`](https://github.com/kingmerwj1234-wq/Mirroring/raw/main/repos%2Fv2.1-pre-2_v2.1-pre-2%2Fzyrln-2.1-pre-2-windows-amd64.zip) (7.0 MB) `(CRC32: 448606a2)`
 
 </details>
