@@ -13,13 +13,13 @@
         {
           "name": "zyrln-2.1-pre-2-android.zip",
           "size": 13059483,
-          "crc32": "b4622876",
+          "crc32": "e05d9c2c",
           "path": "repos/v2.1-pre-2_v2.1-pre-2/zyrln-2.1-pre-2-android.zip"
         },
         {
           "name": "zyrln-2.1-pre-2-windows-amd64.zip",
           "size": 7320244,
-          "crc32": "b3e1717d",
+          "crc32": "e1db8ceb",
           "path": "repos/v2.1-pre-2_v2.1-pre-2/zyrln-2.1-pre-2-windows-amd64.zip"
         },
         {
@@ -77,19 +77,19 @@
         {
           "name": "mhrv-rs-android-x86-v1.9.38.zip",
           "size": 15085911,
-          "crc32": "a357acc0",
+          "crc32": "94dae59f",
           "path": "repos/v1.9.38_v1.9.38/mhrv-rs-android-x86-v1.9.38.zip"
         },
         {
           "name": "mhrv-rs-linux-amd64.tar.zip",
           "size": 11228990,
-          "crc32": "0b00053e",
+          "crc32": "0f92222b",
           "path": "repos/v1.9.38_v1.9.38/mhrv-rs-linux-amd64.tar.zip"
         },
         {
           "name": "mhrv-rs-macos-amd64.tar.zip",
           "size": 8486742,
-          "crc32": "349bbfc6",
+          "crc32": "2678de02",
           "path": "repos/v1.9.38_v1.9.38/mhrv-rs-macos-amd64.tar.zip"
         },
         {
@@ -101,49 +101,49 @@
         {
           "name": "mhrv-rs-openwrt-mipsel-softfloat.tar.zip",
           "size": 3011838,
-          "crc32": "a0aecbf4",
+          "crc32": "8254c923",
           "path": "repos/v1.9.38_v1.9.38/mhrv-rs-openwrt-mipsel-softfloat.tar.zip"
         },
         {
           "name": "mhrv-rs-linux-musl-amd64.tar.zip",
           "size": 2993429,
-          "crc32": "3a79357d",
+          "crc32": "ce05c859",
           "path": "repos/v1.9.38_v1.9.38/mhrv-rs-linux-musl-amd64.tar.zip"
         },
         {
           "name": "mhrv-rs-android-arm64-v8a-v1.9.38.zip",
           "size": 14668118,
-          "crc32": "55bdc027",
+          "crc32": "f4a3d0cd",
           "path": "repos/v1.9.38_v1.9.38/mhrv-rs-android-arm64-v8a-v1.9.38.zip"
         },
         {
           "name": "mhrv-rs-android-armeabi-v7a-v1.9.38.zip",
           "size": 14207953,
-          "crc32": "6877cec2",
+          "crc32": "95dbcfcb",
           "path": "repos/v1.9.38_v1.9.38/mhrv-rs-android-armeabi-v7a-v1.9.38.zip"
         },
         {
           "name": "mhrv-rs-android-universal-v1.9.38.zip",
           "size": 26807606,
-          "crc32": "3cad07e8",
+          "crc32": "cc9d524a",
           "path": "repos/v1.9.38_v1.9.38/mhrv-rs-android-universal-v1.9.38.zip"
         },
         {
           "name": "mhrv-rs-android-x86_64-v1.9.38.zip",
           "size": 14969660,
-          "crc32": "4037bf2e",
+          "crc32": "4ccf6d97",
           "path": "repos/v1.9.38_v1.9.38/mhrv-rs-android-x86_64-v1.9.38.zip"
         },
         {
           "name": "mhrv-rs-macos-arm64.tar.zip",
           "size": 7679410,
-          "crc32": "b2b7bb7d",
+          "crc32": "ccde3964",
           "path": "repos/v1.9.38_v1.9.38/mhrv-rs-macos-arm64.tar.zip"
         },
         {
           "name": "mhrv-rs-linux-arm64.tar.zip",
           "size": 2706198,
-          "crc32": "641c22a6",
+          "crc32": "86cff4e8",
           "path": "repos/v1.9.38_v1.9.38/mhrv-rs-linux-arm64.tar.zip"
         },
         {
@@ -155,13 +155,13 @@
         {
           "name": "mhrv-rs-raspbian-armhf.tar.zip",
           "size": 2648059,
-          "crc32": "ded77029",
+          "crc32": "bbfa2cb6",
           "path": "repos/v1.9.38_v1.9.38/mhrv-rs-raspbian-armhf.tar.zip"
         },
         {
           "name": "mhrv-rs-linux-musl-arm64.tar.zip",
           "size": 2758148,
-          "crc32": "74bf352f",
+          "crc32": "a8f2e4d8",
           "path": "repos/v1.9.38_v1.9.38/mhrv-rs-linux-musl-arm64.tar.zip"
         }
       ],
@@ -241,13 +241,13 @@
         {
           "name": "v2rayN-windows-64_split.zip",
           "size": 67131158,
-          "crc32": "ba4660c3",
+          "crc32": "f6755afc",
           "path": "repos/8.0.6_8.0.6/v2rayN-windows-64_split.zip"
         },
         {
           "name": "v2rayN-windows-64_split.z01",
           "size": 103809024,
-          "crc32": "6252ed50",
+          "crc32": "d0a2deab",
           "path": "repos/8.0.6_8.0.6/v2rayN-windows-64_split.z01"
         }
       ],
@@ -267,7 +267,7 @@
         {
           "name": "v2rayNG_2.4.7_universal.zip",
           "size": 74318705,
-          "crc32": "e682a4bc",
+          "crc32": "35506038",
           "path": "repos/2.4.7_2.4.7/v2rayNG_2.4.7_universal.zip"
         }
       ],
@@ -281,123 +281,123 @@
       "method": "github_release"
     },
     "Chocolate4U/Iran-v2ray-rules": {
-      "folder": "repos/202612211216_202612211216",
-      "tag": "202612211216",
+      "folder": "repos/202612221201_202612221201",
+      "tag": "202612221201",
       "files": [
         {
           "name": "Security-ip.mmdb",
-          "size": 218310,
-          "crc32": "e8a3711b",
-          "path": "repos/202612211216_202612211216/Security-ip.mmdb"
+          "size": 214418,
+          "crc32": "a964125b",
+          "path": "repos/202612221201_202612221201/Security-ip.mmdb"
         },
         {
           "name": "Services.mmdb",
-          "size": 535583,
-          "crc32": "7110c1cc",
-          "path": "repos/202612211216_202612211216/Services.mmdb"
+          "size": 536024,
+          "crc32": "701e4dcd",
+          "path": "repos/202612221201_202612221201/Services.mmdb"
         },
         {
           "name": "geoip-lite.dat",
-          "size": 36344,
-          "crc32": "111a9087",
-          "path": "repos/202612211216_202612211216/geoip-lite.dat"
+          "size": 36440,
+          "crc32": "e922f3be",
+          "path": "repos/202612221201_202612221201/geoip-lite.dat"
         },
         {
           "name": "security.dat",
-          "size": 3214208,
-          "crc32": "2285627a",
-          "path": "repos/202612211216_202612211216/security.dat"
+          "size": 3131077,
+          "crc32": "ea3c6c58",
+          "path": "repos/202612221201_202612221201/security.dat"
         },
         {
           "name": "geoip.dat",
-          "size": 16422864,
-          "crc32": "f885964a",
-          "path": "repos/202612211216_202612211216/geoip.dat"
+          "size": 16599575,
+          "crc32": "4c4f008f",
+          "path": "repos/202612221201_202612221201/geoip.dat"
         },
         {
           "name": "security-ip.dat",
-          "size": 17346,
-          "crc32": "cfbc6acf",
-          "path": "repos/202612211216_202612211216/security-ip.dat"
+          "size": 17016,
+          "crc32": "db2b3052",
+          "path": "repos/202612221201_202612221201/security-ip.dat"
         },
         {
           "name": "geoip-services.dat",
-          "size": 314159,
-          "crc32": "2d02b0fc",
-          "path": "repos/202612211216_202612211216/geoip-services.dat"
+          "size": 314339,
+          "crc32": "a62d6640",
+          "path": "repos/202612221201_202612221201/geoip-services.dat"
         },
         {
           "name": "geosite-lite.dat",
-          "size": 1938994,
-          "crc32": "fec68e99",
-          "path": "repos/202612211216_202612211216/geosite-lite.dat"
+          "size": 1939021,
+          "crc32": "0698c765",
+          "path": "repos/202612221201_202612221201/geosite-lite.dat"
         },
         {
           "name": "geosite.dat",
-          "size": 8767873,
-          "crc32": "a8afe80f",
-          "path": "repos/202612211216_202612211216/geosite.dat"
+          "size": 8684769,
+          "crc32": "35292773",
+          "path": "repos/202612221201_202612221201/geosite.dat"
         },
         {
           "name": "Country-lite.mmdb",
-          "size": 130595,
-          "crc32": "f9543329",
-          "path": "repos/202612211216_202612211216/Country-lite.mmdb"
+          "size": 131281,
+          "crc32": "4472954d",
+          "path": "repos/202612221201_202612221201/Country-lite.mmdb"
         },
         {
           "name": "Country.mmdb",
-          "size": 8408631,
-          "crc32": "07996245",
-          "path": "repos/202612211216_202612211216/Country.mmdb"
+          "size": 8434867,
+          "crc32": "d63c7056",
+          "path": "repos/202612221201_202612221201/Country.mmdb"
         }
       ],
       "original_assets": [
         {
           "name": "Country-lite.mmdb",
-          "size": 130595
+          "size": 131281
         },
         {
           "name": "Country.mmdb",
-          "size": 8408631
+          "size": 8434867
         },
         {
           "name": "geoip-lite.dat",
-          "size": 36344
+          "size": 36440
         },
         {
           "name": "geoip-services.dat",
-          "size": 314159
+          "size": 314339
         },
         {
           "name": "geoip.dat",
-          "size": 16422864
+          "size": 16599575
         },
         {
           "name": "geosite-lite.dat",
-          "size": 1938994
+          "size": 1939021
         },
         {
           "name": "geosite.dat",
-          "size": 8767873
+          "size": 8684769
         },
         {
           "name": "security-ip.dat",
-          "size": 17346
+          "size": 17016
         },
         {
           "name": "Security-ip.mmdb",
-          "size": 218310
+          "size": 214418
         },
         {
           "name": "security.dat",
-          "size": 3214208
+          "size": 3131077
         },
         {
           "name": "Services.mmdb",
-          "size": 535583
+          "size": 536024
         }
       ],
-      "url": "https://github.com/Chocolate4U/Iran-v2ray-rules/releases/download/202612211216/Services.mmdb",
+      "url": "https://github.com/Chocolate4U/Iran-v2ray-rules/releases/download/202612221201/Services.mmdb",
       "method": "github_release"
     }
   },
