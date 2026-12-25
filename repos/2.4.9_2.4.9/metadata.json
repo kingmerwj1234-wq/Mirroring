@@ -1,0 +1,19 @@
+{
+  "url": "https://github.com/2dust/v2rayNG/releases/download/2.4.9/v2rayNG_2.4.9_universal.apk",
+  "method": "github_release",
+  "repo": "2dust/v2rayNG",
+  "tag": "2.4.9",
+  "assets": [
+    {
+      "name": "v2rayNG_2.4.9_universal.apk",
+      "size": 77061406
+    }
+  ],
+  "crc32": {
+    "v2rayNG_2.4.9_universal.zip": "a2343490"
+  },
+  "total_size": 75701275,
+  "release_date": "2026-12-25T02:24:05Z",
+  "use_lfs": false,
+  "downloaded": "2026-12-25T12:46:59.580646+00:00"
+}
