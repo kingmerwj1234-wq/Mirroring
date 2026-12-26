@@ -10,11 +10,11 @@
     }
   ],
   "crc32": {
-    "v2rayN-windows-64_split.zip": "f74bd70b",
-    "v2rayN-windows-64_split.z01": "900050b6"
+    "v2rayN-windows-64_split.z01": "ca174b68",
+    "v2rayN-windows-64_split.zip": "cea1d596"
   },
   "total_size": 170940182,
   "release_date": "2026-12-17T11:08:24Z",
   "use_lfs": false,
-  "downloaded": "2026-12-25T12:46:55.165008+00:00"
+  "downloaded": "2026-12-26T12:03:30.646946+00:00"
 }
